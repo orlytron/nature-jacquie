@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Book a session — Jacquie Israel</title>
-<meta name="description" content="Get in touch about a horticulture workshop for your facility or team in Los Angeles.">
+<title>Get in touch — Jacquie Israel</title>
+<meta name="description" content="Ask Jacquie Israel about a hands-on plant workshop for your group in Los Angeles.">
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -19,32 +19,44 @@
 <a class="btn on" href="/book.html">Book a session</a>
 </nav>
 </header>
+
 <section style="padding-top:22px">
 <div class="cols">
 <div class="side">
-<h1 style="font-size:clamp(32px,4.5vw,44px);line-height:1.1">Tell her what you are planning</h1>
-<p class="lead" style="margin-top:18px">She answers every inquiry herself.</p>
-<p style="margin-top:22px;color:var(--soft)">[CONTACT EMAIL]<br>[TRAVEL RADIUS]</p>
+<h1 style="font-size:clamp(32px,4.5vw,44px);line-height:1.1">Tell me what you're planning</h1>
+<p class="lead" style="margin-top:18px">I read everything myself and I'll get back to you.</p>
+<p style="margin-top:20px;color:var(--soft)">[CONTACT EMAIL]</p>
 </div>
-<form class="panel" onsubmit="return false">
+
+<form class="panel" method="POST" action="[FORM ENDPOINT]">
 <div class="two">
-<div><label for="n">Your name</label><input id="n" name="name"></div>
-<div><label for="o">Organization</label><input id="o" name="org"></div>
+<div><label for="n">Your name</label><input id="n" name="name" required></div>
+<div><label for="e">Email</label><input id="e" name="email" type="email" required></div>
 </div>
-<div style="margin-top:16px"><label for="e">Email</label><input id="e" name="email" type="email"></div>
+<div style="margin-top:16px"><label for="o">Where you're from</label><input id="o" name="organization" placeholder="School, facility, company, or just you"></div>
 <div class="two" style="margin-top:16px">
-<div><label for="g">Group size</label><select id="g" name="group"><option>Under 15</option><option>15&ndash;30</option><option>30&ndash;60</option><option>60&ndash;100</option></select></div>
-<div><label for="s">Season you have in mind</label><select id="s" name="season"><option>Not sure yet</option><option>Spring</option><option>Summer</option><option>Autumn</option><option>Winter</option></select></div>
+<div><label for="k">Who's it for</label><select id="k" name="group">
+<option>Senior living or memory care</option>
+<option>Rehabilitation or recovery</option>
+<option>Kids with autism</option>
+<option>A school group</option>
+<option>A company team</option>
+<option>A private group</option>
+<option>Something else</option>
+</select></div>
+<div><label for="g">How many people</label><select id="g" name="size">
+<option>Under 15</option><option>15&ndash;30</option><option>30&ndash;60</option><option>60&ndash;100</option>
+</select></div>
 </div>
-<div style="margin-top:16px"><label for="m">Which workshops interest you?</label><textarea id="m" name="message" rows="4"></textarea></div>
-<button class="btn" type="submit" style="margin-top:20px;width:100%">Send inquiry</button>
-<p style="font-size:14px;color:var(--soft);margin:14px 0 0">[Form is not wired up yet — needs an email endpoint.]</p>
+<div style="margin-top:16px"><label for="m">Anything else?</label><textarea id="m" name="message" rows="4" placeholder="A season you have in mind, a workshop you liked, a date"></textarea></div>
+<button class="btn" type="submit" style="margin-top:20px;width:100%">Send</button>
 </form>
 </div>
 </section>
+
 <footer>
 <span>Jacquie Israel &middot; Bring Plants to the People &middot; Los Angeles</span>
-<span><a href="/about.html">About</a></span>
+<span><a href="/workshops.html">Workshops</a></span>
 </footer>
 </div>
 </body>
