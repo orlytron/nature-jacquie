@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Source+Sans+3:wght@400;600&display=swap');
-:root{--oat:#F6F0E6;--oat2:#EBE2D3;--line:#DCD0BB;--bark:#2B241D;--soft:#5E5449;--clay:#BC5F38;--clayd:#A14A28;--moss:#566A47;--mari:#D9941F;--beet:#9B2F4E;--sky:#40699B}
+:root{--oat:#F6F0E6;--oat2:#EBE2D3;--oat3:#F2EADC;--line:#DCD0BB;--bark:#2B241D;--soft:#5E5449;--clay:#BC5F38;--clayd:#A14A28;--moss:#566A47;--mari:#D9941F;--beet:#9B2F4E;--sky:#40699B}
 *{box-sizing:border-box}
 body{margin:0;background:var(--oat);color:var(--bark);font:17px/1.6 'Source Sans 3',system-ui,sans-serif}
 h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:400;margin:0;letter-spacing:-.01em}
@@ -17,6 +17,7 @@ nav a.btn:hover,.btn:hover{background:#8A3E21;border-bottom:0}
 .lead{font-size:20px;line-height:1.6;color:var(--soft);max-width:34em}
 section{padding:56px 0}
 .wave{display:block;width:100%;height:60px}
+.band{padding:0}
 footer{border-top:1.5px solid var(--line);margin-top:40px;padding:30px 0 50px;color:var(--soft);font-size:16px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
 .tile{background:var(--oat);border:1.5px solid var(--line);border-radius:24px;overflow:hidden;text-decoration:none;color:var(--bark);display:block}
