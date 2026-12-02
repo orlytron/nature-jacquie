@@ -1,26 +1,27 @@
-# jacquie-israel
+# nature-jacquie
 
 Marketing site for Jacquie Israel — therapeutic horticulture workshops, Los Angeles.
 
-Static site. No build step, no dependencies. Vercel serves the files as-is.
+Static site. No build step, no dependencies, no JavaScript. Vercel serves the files as-is.
 
 ## Files
 
 - `index.html` — home
-- `workshops.html` — catalogue, filterable by season
-- `about.html` — bio and credentials
+- `workshops.html` — all twenty workshops, grouped by season
+- `about.html` — bio, what the work is, what the research shows
 - `book.html` — enquiry form
 - `styles.css` — shared styles and colour tokens
-- `workshops.js` — the workshop list and tile renderer
+- `images/` — photography
 
 ## Editing
 
-Workshop titles and seasons live in the `WORKSHOPS` array in `workshops.js`.
-Colours live in the `:root` block at the top of `styles.css`.
+Workshop titles and descriptions are plain markup in `workshops.html`, grouped under
+season headings. Colours live in the `:root` block at the top of `styles.css`.
 
 ## Outstanding
 
-- Workshop tile images (export page 1 of each Canva deck into `/images`)
-- Bio, training line and facility list on `about.html`
+- Workshop images (export page 1 of each Canva deck into `images/`)
+- Bio paragraph and the exact UCLA Extension programme name on `about.html`
+- Facility list on `about.html`
 - Contact email and travel radius on `book.html`
 - Enquiry form is not wired to an endpoint
