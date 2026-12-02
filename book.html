@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a session — Jacquie Israel</title>
+<meta name="description" content="Enquire about a horticulture workshop for your facility or team in Los Angeles.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="/">Jacquie Israel</a>
+<nav>
+<a href="/workshops.html">Workshops</a>
+<a href="/about.html">About</a>
+<a class="btn on" href="/book.html">Book a session</a>
+</nav>
+</header>
+<section style="padding-top:22px">
+<div class="cols">
+<div class="side">
+<h1 style="font-size:clamp(32px,4.5vw,44px);line-height:1.1">Tell her what you are planning</h1>
+<p class="lead" style="margin-top:18px">She answers every enquiry herself.</p>
+<p style="margin-top:22px;color:var(--soft)">[CONTACT EMAIL]<br>[TRAVEL RADIUS]</p>
+</div>
+<form class="panel" onsubmit="return false">
+<div class="two">
+<div><label for="n">Your name</label><input id="n" name="name"></div>
+<div><label for="o">Organization</label><input id="o" name="org"></div>
+</div>
+<div style="margin-top:16px"><label for="e">Email</label><input id="e" name="email" type="email"></div>
+<div class="two" style="margin-top:16px">
+<div><label for="g">Group size</label><select id="g" name="group"><option>Under 15</option><option>15&ndash;30</option><option>30&ndash;60</option><option>60&ndash;100</option></select></div>
+<div><label for="s">Season you have in mind</label><select id="s" name="season"><option>Not sure yet</option><option>Spring</option><option>Summer</option><option>Autumn</option><option>Winter</option></select></div>
+</div>
+<div style="margin-top:16px"><label for="m">Which workshops interest you?</label><textarea id="m" name="message" rows="4"></textarea></div>
+<button class="btn" type="submit" style="margin-top:20px;width:100%">Send enquiry</button>
+<p style="font-size:14px;color:var(--soft);margin:14px 0 0">[Form is not wired up yet — needs an email endpoint.]</p>
+</form>
+</div>
+</section>
+<footer>
+<span>Jacquie Israel &middot; Therapeutic horticulture &middot; Los Angeles</span>
+<span><a href="/about.html">About</a></span>
+</footer>
+</div>
+</body>
+</html>

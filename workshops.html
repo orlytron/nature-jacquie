@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workshop catalogue — Jacquie Israel</title>
+<meta name="description" content="All twenty hands-on horticulture workshops, browsable by season.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="/">Jacquie Israel</a>
+<nav>
+<a class="on" href="/workshops.html">Workshops</a>
+<a href="/about.html">About</a>
+<a class="btn" href="/book.html">Book a session</a>
+</nav>
+</header>
+<section style="padding:22px 0 0">
+<h1 style="font-size:clamp(34px,5vw,52px);line-height:1.08">The workshop catalogue</h1>
+<p class="lead" style="margin-top:18px">Twenty workshops she runs on site. Browse by season, then send the ones you want.</p>
+</section>
+<section style="padding:28px 0 0">
+<div class="pills" id="pills"></div>
+<p style="margin:0 0 24px;color:var(--soft)"><strong id="count"></strong></p>
+<div class="grid" id="grid"></div>
+</section>
+<footer>
+<span>Jacquie Israel &middot; Therapeutic horticulture &middot; Los Angeles</span>
+<span><a href="/book.html">Enquire</a></span>
+</footer>
+</div>
+<script src="/workshops.js"></script>
+<script>
+var SEASONS=['all','spring','summer','autumn','winter','year-round'];
+var active='all';
+var pills=document.getElementById('pills'),grid=document.getElementById('grid'),count=document.getElementById('count');
+SEASONS.forEach(function(s){var b=document.createElement('button');b.className='pill';b.type='button';b.textContent=(s==='all'?'All seasons':s);b.setAttribute('aria-pressed',String(s===active));b.dataset.season=s;b.onclick=function(){active=s;render();};pills.appendChild(b);});
+function render(){
+  Array.prototype.forEach.call(pills.children,function(b){b.setAttribute('aria-pressed',String(b.dataset.season===active));});
+  var out=[];
+  WORKSHOPS.forEach(function(w,i){ if(active==='all'||w.s.indexOf(active)>-1){ out.push(tileHTML(w,i)); } });
+  grid.innerHTML=out.join('');
+  count.textContent=out.length+' of '+WORKSHOPS.length+' workshops';
+}
+render();
+</script>
+</body>
+</html>
